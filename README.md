@@ -85,34 +85,34 @@
 - [x] #2 File organiser (by extension)
 - [x] #3 Weather CLI (free API)
 - [x] #4 CSV data cleaner
-- [] #5 Simple web scraper
-- [ ] #6 Password generator CLI
+- [X] #5 Simple web scraper
+- [X] #6 Password generator CLI
 - [x] #7 Log parser + report
 - [x] #8 GitHub repo lister (API)
 - [ ] #9 Expense tracker (CSV)
 - [ ] #10 Automated file backup
 
 **Deliverables**
-- [ ] 10 Python projects on GitHub with good READMEs
-- [ ] Blog post: “10 Python projects I built as a complete beginner”
+- [X] 10 Python projects on GitHub with good READMEs
+- [X] Blog post: “10 Python projects I built as a complete beginner”
 
 ---
 
 ## Phase 1 – Linux Mastery & Scripting (Compressed: 35–40 days)
 
 ### System Fundamentals
-- [ ] Boot process (GRUB, systemd)
-- [ ] File systems (ext4, xfs, Btrfs, LVM)
-- [ ] /proc, /sys
-- [ ] Users, groups, permissions, ACLs
-- [ ] Package management (apt, snap, flatpak)
+- [X] Boot process (GRUB, systemd)
+- [x] File systems (ext4, xfs, Btrfs, LVM)
+- [X] /proc, /sys
+- [X] Users, groups, permissions, ACLs
+- [X] Package management (apt, snap, flatpak)
 
 ### Process & Performance
-- [ ] Process lifecycle, signals, zombies
-- [ ] Custom systemd services
-- [ ] Performance tools (htop, iotop, iostat, vmstat, sar)
-- [ ] journalctl, rsyslog, logrotate
-- [ ] Cron + systemd timers
+- [X] Process lifecycle, signals, zombies
+- [X] Custom systemd services
+- [X] Performance tools (htop, iotop, iostat, vmstat, sar)
+- [X] journalctl, rsyslog, logrotate
+- [X] Cron + systemd timers
 
 ### Networking & Security
 - [ ] TCP/IP + practical tools (tcpdump, ss, traceroute)
